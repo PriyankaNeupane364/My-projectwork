@@ -1,0 +1,38 @@
+body{
+    font-family: sans-serif;
+    padding: 30px;
+    background: white;
+}
+h1{text-align: center;
+    margin-bottom: 30px;
+
+}
+.box{
+    width: 15rem;
+    height: 8rem;
+    margin: 1rem auto;
+    background-color: aquamarine;
+    color: black;
+    display:  flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.4s ease;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.rotate:hover{
+    transform: rotate(45deg);
+}
+
+.scale:hover{
+    transform: scale(0.5);
+}
+
+.skew:hover{
+    transform: skew(20deg,10deg);
+}
+
+.translate:hover{
+    transform: translate(50px,30px);
+}

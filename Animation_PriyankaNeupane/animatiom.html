@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Car and Sun Animation</title>
+  <link rel="stylesheet" href="animation.css">
+</head>
+<body>
+
+  <!-- sun -->
+  <div class="sun">
+    <img src="sun.png" alt="Sun" />
+  </div>
+
+  <!-- Road -->
+  <div class="road">
+    <div class="road-line"></div>
+  </div>
+
+  <!-- Car -->
+  <div class="car" id="car">
+    <img src="Car.png" class="Blue-Car" alt="Blue Car">
+  </div>
+
+  <!-- Controls -->
+  <div class="controls">
+    <button onclick="speedUp()">Fast</button>
+    <button onclick="slowDown()">Slow</button>
+    <button onclick="stop()">stop</button>
+  </div>
+
+  <script>
+    const car = document.getElementById("car");
+
+    let carSpeed = 10;
+
+    function updateSpeed() {
+      if (getComputedStyle(car).animationPlayState === 'running'){
+      car.style.animationDuration = carSpeed + "s";
+      }
+    }
+
+    function speedUp() {
+      carSpeed = 5
+      car.style.animationPlayState = 'running';
+      updateSpeed();
+    }
+
+    function slowDown() {
+      carSpeed = 13;
+      car.style.animationPlayState = 'running';
+      updateSpeed();
+    }
+
+    function stop(){
+      car.style.animationPlayState = 'paused';
+    }
+
+    updateSpeed();
+  </script>
+
+</body>
+</html>

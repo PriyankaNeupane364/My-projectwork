@@ -1,0 +1,93 @@
+.section{
+    height: 70rem;
+    width: 70rem;
+   
+    margin-left: 7%;
+    text-align: center;
+}
+.circle{
+    display: flex;
+    justify-content: space-around;
+}
+.Left{
+    height: 8rem;
+    width: 8rem;
+    background-color: red;
+    text-align: center;
+    border-radius: 50%;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.Center{
+    height: 8rem;
+    width: 8rem;
+    background-color: yellow;
+    text-align: center;
+    border-radius: 50%;
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.Right{
+    height: 8rem;
+    width: 8rem;
+    background-color: green;
+    text-align: center;
+    border-radius: 50%;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.welcome{
+    height: 4rem;
+    width: 85%;
+    background-color: gray;
+    margin-left: 90px;
+    margin-bottom: 9px;
+    margin-top: 9px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+
+.one{
+    height: 15rem;
+    width: 15rem;
+    background-color: yellow;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.two{
+    height: 15rem;
+    width: 15rem;
+    background-color: yellow;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.three{
+    height: 15rem;
+    width: 15rem;
+    background-color: yellow;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.text{
+    margin-top: 3rem;
+    display: flex;
+    justify-content: space-around;
+}

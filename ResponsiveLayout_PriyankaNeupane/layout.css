@@ -1,0 +1,75 @@
+.box-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: repeat(6, 100px);
+    gap: 10px;
+}
+
+.box1, .box2, .box3, .box4,.box5,.box6,.box7,.box8,.box9,.box10{
+    border-radius: 10px;
+    color: white;
+    padding: 2rem;
+    font-size: 28px;
+}
+
+.box1{
+    background-color: rgb(224, 70, 101);
+    grid-column: span 2;
+    grid-row: span 2;
+  
+}
+
+.box2{
+    background-color: orange;
+    grid-column: span 2;
+
+}
+
+.box3{
+    background-color: rgb(188, 3, 188);
+}
+
+.box4{
+    background-color: rgb(78, 99, 76);
+}
+
+.box5{
+    background-color: gray;
+}
+.box6{
+    background-color: rgb(66, 208, 66);
+    grid-row: span 2;
+
+}
+.box7{
+    background-color: rgb(64, 192, 243);
+    grid-row: span 3;
+    grid-column: span 2;
+
+}
+
+.box8{
+    background-color: darkblue;
+}
+
+.box9{
+    background-color: brown;
+    grid-column: span 2;
+  
+}
+
+.box10{
+    background-color: red;
+    grid-column: span 4;
+   
+}
+
+@media only screen and (max-width: 768px){
+    .box-container{
+        display: flex;
+        flex-direction: column;
+    }
+    .box-container div{
+        padding: 30px;
+    }
+}
